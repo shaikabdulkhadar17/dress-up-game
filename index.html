@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dress Up Game</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c9a7e8">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="window">
+  <div class="titlebar">
+    <span>Dress Up Game</span>
+    <button id="toggle" onclick="toggleNight()">☾</button>
+  </div>
+  <canvas id="scene" width="160" height="180"></canvas>
+  <div class="tray">
+    <button onclick="shift(-1)">◀</button>
+    <canvas class="thumb" id="t0" width="40" height="40" onclick="pick(0)"></canvas>
+    <canvas class="thumb" id="t1" width="40" height="40" onclick="pick(1)"></canvas>
+    <canvas class="thumb" id="t2" width="40" height="40" onclick="pick(2)"></canvas>
+    <button onclick="shift(1)">▶</button>
+  </div>
+  <div class="footer">
+    <button onclick="resetAll()">Reset</button>
+    <p class="hint">Laptop: ← → scroll, 1 2 3 wear, R reset, D day/night</p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
